@@ -1,0 +1,104 @@
+@font-face {
+    font-family: 'Vend Sans';
+    src: url('fonts/VendSans-Regular.woff') format('woff');
+}
+
+.nav-link.active {
+    background-color: #ffc107;
+    color: black !important;
+    border-radius: 5px;
+}
+
+.nav-link:hover {
+    background-color: #ffc107;
+    color: black !important;
+    border-radius: 5px;
+}
+
+.nav-link {
+    padding: 10px 20px;
+    border-radius: 5px;
+    width : 100%;
+    padding-left: 20px !important;
+    padding-right: 20px !important;
+    display: inline-block;
+    text-align: Left;
+}
+
+.nav-item {
+    margin-top: 10px;
+}
+
+.navbar-nav .nav-item {
+    margin: 5px;
+
+}
+
+body, html {
+    height: 100%;
+}
+
+/* The hero image */
+.hero-image {
+    /* Use "linear-gradient" to add a darken background effect to the image (photographer.jpg). This will make the text easier to read */
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("resImage.jpg");
+
+    /* Set a specific height */
+    height: 50%;
+
+    /* Position and center the image to scale nicely on all screens */
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+}
+
+/* Place text in the middle of the image */
+.hero-text {
+    text-align: center;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+}
+
+body {
+    font-family: 'Vend Sans', sans-serif;
+}
+
+h1, h2 {
+    font-family: 'Playwrite IE', cursive;
+}
+
+h1 {
+    font-family: 'Playwrite IE', cursive;
+    font-size: 3rem;
+    letter-spacing: 1px;
+}
+
+.hero-title {
+    font-family: 'Playwrite IE', cursive;
+}
+
+.section-title {
+    font-family: 'Vend Sans', sans-serif;
+    font-weight: 600;
+}
+
+.menu-section {
+    display: flex;
+    align-items: center;
+    width: 100%;
+}
+
+.section-title {
+    font-size: 1.8rem;
+    white-space: nowrap;
+}
+
+.dots {
+    flex: 1;
+    margin-left: 10px;
+    border-bottom: 2px dotted #D4AF37; /* gold dots */
+}
