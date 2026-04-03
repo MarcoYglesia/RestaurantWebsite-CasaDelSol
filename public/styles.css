@@ -4,13 +4,13 @@
 }
 
 .nav-link.active {
-    background-color: #ffc107;
+    background-color: #ffd454;
     color: black !important;
     border-radius: 5px;
 }
 
 .nav-link:hover {
-    background-color: #ffc107;
+    background-color: #ffd454;
     color: black !important;
     border-radius: 5px;
 }
@@ -23,6 +23,12 @@
     padding-right: 20px !important;
     display: inline-block;
     text-align: Left;
+    font-family: 'Fjalla One', sans-serif;
+    font-size: 1.6rem !important;
+}
+
+.navbar-brand {
+    font-family: 'Playwrite IE', cursive;
 }
 
 .nav-item {
@@ -44,7 +50,7 @@ body, html {
     background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("resImage.jpg");
 
     /* Set a specific height */
-    height: 50%;
+    height: 60%;
 
     /* Position and center the image to scale nicely on all screens */
     background-position: center;
@@ -67,8 +73,16 @@ body {
     font-family: 'Vend Sans', sans-serif;
 }
 
-h1, h2 {
+p {
+    font-family: 'Vend Sans', sans-serif;
+}
+
+h1 {
     font-family: 'Playwrite IE', cursive;
+}
+
+h2 {
+    font-family: 'Fjalla One', sans-serif;
 }
 
 h1 {
@@ -100,5 +114,65 @@ h1 {
 .dots {
     flex: 1;
     margin-left: 10px;
-    border-bottom: 2px dotted #D4AF37; /* gold dots */
+    border-bottom: 2px dotted #ffd454; /* gold dots */
+}
+
+.story {
+    text-align: center;
+    background-color: #FFC0D4;
+    padding: 40px;
+}
+
+.story {
+    background-color: #FF97B7; /* Pink Background */
+    padding: 60px 20px;
+}
+
+.Story_Left {
+    text-align: center;
+}
+
+.Story_Left h2 {
+    font-family: 'Fjalla One', sans-serif;
+    margin-bottom: 20px;
+}
+
+.Story_Left p {
+    max-width: 650px;
+    margin: 10px auto;
+}
+
+.CDS_Hours {
+    background-color: #ffd454;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+.CDS_Hours h2 {
+    font-family: 'Fjalla One', sans-serif;
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+}
+
+.CDS_Hours p {
+    margin-bottom: 10px;
+}
+
+
+.Hours_Box {
+    display: flex;
+    gap: 10px;
+}
+
+.Hours_Inner_Left {
+    flex: 1; /* bigger */
+    text-align: left;
+    margin-left: 40px;
+}
+
+.Hours_Inner_Right {
+    text-align: left;
+    flex: 2; /* smaller */
 }
