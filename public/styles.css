@@ -1,7 +1,4 @@
-@font-face {
-    font-family: 'Vend Sans';
-    src: url('fonts/VendSans-Regular.woff') format('woff');
-}
+
 
 .nav-link.active {
     background-color: #ffd454;
